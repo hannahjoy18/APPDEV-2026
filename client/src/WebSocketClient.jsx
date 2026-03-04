@@ -16,7 +16,6 @@ const IconMic = () => (
     <line x1="9" y1="22" x2="15" y2="22"/>
   </svg>
 );
-
 const IconMicRecording = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
     <rect x="9" y="2" width="6" height="12" rx="3"/>
@@ -25,43 +24,35 @@ const IconMicRecording = () => (
     <line x1="9" y1="22" x2="15" y2="22" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
   </svg>
 );
-
 const IconMedia = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" width="18" height="18">
     <rect x="3" y="3" width="18" height="14" rx="2"/>
     <circle cx="8.5" cy="8.5" r="1.5"/>
     <polyline points="21 15 16 10 5 21"/>
-    <path d="M14 3v4h4" strokeOpacity="0"/>
-    <path d="M17 8l2-2 2 2" strokeOpacity="0"/>
   </svg>
 );
-
 const IconSend = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
     <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
   </svg>
 );
-
 const IconReply = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" width="13" height="13">
     <polyline points="9 17 4 12 9 7"/>
     <path d="M20 18v-2a4 4 0 0 0-4-4H4"/>
   </svg>
 );
-
 const IconClose = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" width="12" height="12">
     <line x1="18" y1="6" x2="6" y2="18"/>
     <line x1="6" y1="6" x2="18" y2="18"/>
   </svg>
 );
-
 const IconPlay = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14">
     <polygon points="5 3 19 12 5 21 5 3"/>
   </svg>
 );
-
 const IconPause = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14">
     <rect x="6" y="4" width="4" height="16"/>
@@ -74,9 +65,7 @@ const IconPause = () => (
 ═══════════════════════════════════════════ */
 const CSS = `
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@1,400;1,600&display=swap');
-
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
 :root {
   --p100: #fce4ec; --p200: #f8bbd0; --p300: #f48fb1;
   --p400: #e8789a; --p500: #db7093; --p600: #c94f78; --p700: #9b3060;
@@ -84,9 +73,7 @@ const CSS = `
   --glass: rgba(255,255,255,0.74); --gb: rgba(255,182,193,0.38);
   --sp: rgba(201,79,120,0.16); --rb: 18px; --fn: 'Nunito', sans-serif;
 }
-
 html, body, #root { height: 100%; font-family: var(--fn); }
-
 .app-bg {
   min-height: 100vh; display: flex; align-items: center; justify-content: center;
   background:
@@ -96,8 +83,6 @@ html, body, #root { height: 100%; font-family: var(--fn); }
     #fdf0f5;
   padding: 12px;
 }
-
-/* JOIN */
 .join-wrap { width: 100%; max-width: 400px; animation: slideUp .6s cubic-bezier(.16,1,.3,1) both; }
 .join-card {
   background: var(--glass); backdrop-filter: blur(24px);
@@ -127,8 +112,6 @@ html, body, #root { height: 100%; font-family: var(--fn); }
 }
 .join-btn:hover:not(:disabled) { transform:translateY(-2px); box-shadow:0 8px 28px rgba(201,79,120,.4); }
 .join-btn:disabled { opacity:.42; cursor:not-allowed; }
-
-/* CHAT SHELL */
 .chat-shell {
   width:100%; max-width:580px; height:94vh; max-height:800px;
   display:flex; flex-direction:column;
@@ -138,8 +121,6 @@ html, body, #root { height: 100%; font-family: var(--fn); }
   overflow:hidden; animation:slideUp .6s cubic-bezier(.16,1,.3,1) both;
 }
 @keyframes slideUp { from{opacity:0;transform:translateY(32px)} to{opacity:1;transform:translateY(0)} }
-
-/* HEADER */
 .chat-header {
   display:flex; align-items:center; gap:12px; padding:15px 20px;
   border-bottom:1px solid rgba(255,182,193,.22);
@@ -154,8 +135,6 @@ html, body, #root { height: 100%; font-family: var(--fn); }
 .header-name { font-size:1rem; font-weight:900; color:var(--p700); line-height:1.1; }
 .header-sub  { font-size:.72rem; color:var(--ts); font-weight:600; margin-top:2px; }
 .header-right { margin-left:auto; }
-
-/* ONLINE PANEL */
 .online-panel {
   display:flex; align-items:center; gap:6px; padding:7px 18px;
   border-bottom:1px solid rgba(255,182,193,.14);
@@ -168,8 +147,7 @@ html, body, #root { height: 100%; font-family: var(--fn); }
   width:32px; height:32px; border-radius:50%;
   display:flex; align-items:center; justify-content:center;
   font-size:.7rem; color:white; font-weight:800;
-  border:2px solid white; box-shadow:0 1px 6px rgba(0,0,0,.1);
-  transition:transform .2s;
+  border:2px solid white; box-shadow:0 1px 6px rgba(0,0,0,.1); transition:transform .2s;
 }
 .o-av:hover { transform:scale(1.12); }
 .o-dot { position:absolute; bottom:0; right:0; width:9px; height:9px; border-radius:50%; border:2px solid white; }
@@ -182,15 +160,12 @@ html, body, #root { height: 100%; font-family: var(--fn); }
   opacity:0; transition:opacity .15s;
 }
 .o-av-wrap:hover .o-name-tip { opacity:1; }
-
-/* MESSAGES */
 .messages-area {
   flex:1; overflow-y:auto; padding:14px 14px 6px;
   display:flex; flex-direction:column; gap:2px; scroll-behavior:smooth;
 }
 .messages-area::-webkit-scrollbar { width:4px; }
 .messages-area::-webkit-scrollbar-thumb { background:rgba(219,112,147,.18); border-radius:4px; }
-
 .date-sep {
   text-align:center; font-size:.68rem; color:var(--ts); font-weight:800;
   margin:10px 0 4px; letter-spacing:.5px;
@@ -198,27 +173,22 @@ html, body, #root { height: 100%; font-family: var(--fn); }
 }
 .date-sep::before,.date-sep::after { content:''; flex:1; height:1px; background:rgba(255,182,193,.3); }
 .sys-msg { text-align:center; font-size:.73rem; color:var(--ts); font-style:italic; margin:4px 0; font-weight:600; }
-
 .msg-row {
   display:flex; align-items:flex-end; gap:6px; margin-bottom:1px;
   animation:msgIn .28s cubic-bezier(.16,1,.3,1) both;
 }
 @keyframes msgIn { from{opacity:0;transform:translateY(7px) scale(.97)} to{opacity:1;transform:translateY(0) scale(1)} }
 .msg-row.mine { flex-direction:row-reverse; }
-
 .msg-av {
   width:28px; height:28px; border-radius:50%;
   display:flex; align-items:center; justify-content:center;
   font-size:.6rem; color:white; font-weight:800; flex-shrink:0; align-self:flex-end;
 }
 .msg-av.invisible { visibility:hidden; }
-
 .msg-col { display:flex; flex-direction:column; max-width:68%; gap:2px; }
 .mine   .msg-col { align-items:flex-end; }
 .theirs .msg-col { align-items:flex-start; }
 .msg-sender-name { font-size:.67rem; color:var(--ts); font-weight:800; padding:0 4px; }
-
-/* REPLY PREVIEW */
 .reply-preview {
   display:flex; flex-direction:column; padding:5px 10px; border-radius:10px;
   margin-bottom:2px; max-width:100%;
@@ -229,12 +199,7 @@ html, body, #root { height: 100%; font-family: var(--fn); }
 .mine .reply-preview-sender { color:rgba(255,255,255,.85); }
 .reply-preview-text { font-size:.72rem; color:var(--tm); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:200px; }
 .mine .reply-preview-text { color:rgba(255,255,255,.75); }
-
-/* BUBBLE */
-.bubble {
-  padding:9px 14px; border-radius:var(--rb);
-  font-size:.9rem; line-height:1.45; word-break:break-word;
-}
+.bubble { padding:9px 14px; border-radius:var(--rb); font-size:.9rem; line-height:1.45; word-break:break-word; }
 .mine .bubble {
   background:linear-gradient(135deg,var(--p400) 0%,var(--p600) 100%);
   color:white; border-bottom-right-radius:5px;
@@ -251,7 +216,6 @@ html, body, #root { height: 100%; font-family: var(--fn); }
 .theirs .bubble.top    { border-top-left-radius:var(--rb); }
 .theirs .bubble.middle { border-top-left-radius:5px; }
 .theirs .bubble.bottom { border-top-left-radius:5px; border-bottom-left-radius:var(--rb); }
-
 .bubble-wrap { position:relative; display:flex; align-items:center; gap:5px; }
 .mine .bubble-wrap { flex-direction:row-reverse; }
 .reply-btn {
@@ -259,17 +223,13 @@ html, body, #root { height: 100%; font-family: var(--fn); }
   width:26px; height:26px; border-radius:50%; border:none;
   background:rgba(255,255,255,.85); color:var(--p500);
   display:flex; align-items:center; justify-content:center;
-  cursor:pointer; flex-shrink:0;
-  box-shadow:0 1px 6px rgba(0,0,0,.1);
+  cursor:pointer; flex-shrink:0; box-shadow:0 1px 6px rgba(0,0,0,.1);
   transition:opacity .15s,transform .15s,background .15s;
 }
 .bubble-wrap:hover .reply-btn { opacity:1; pointer-events:all; }
 .reply-btn:hover { background:var(--p100); transform:scale(1.1); }
-
 .bubble-time { font-size:.61rem; color:var(--ts); font-weight:600; padding:0 4px; }
 .mine .bubble-time { text-align:right; }
-
-/* MEDIA */
 .media-bubble {
   border-radius:var(--rb); overflow:hidden; max-width:240px;
   cursor:pointer; box-shadow:0 2px 14px rgba(201,79,120,.18); position:relative;
@@ -285,8 +245,6 @@ html, body, #root { height: 100%; font-family: var(--fn); }
 }
 .spinner { width:18px; height:18px; border:2.5px solid rgba(255,255,255,.35); border-top-color:white; border-radius:50%; animation:spin .7s linear infinite; }
 @keyframes spin { to{transform:rotate(360deg)} }
-
-/* VOICE BUBBLE */
 .voice-bubble {
   display:flex; align-items:center; gap:8px;
   padding:10px 14px; border-radius:var(--rb);
@@ -297,28 +255,20 @@ html, body, #root { height: 100%; font-family: var(--fn); }
 .voice-play-btn {
   width:30px; height:30px; border-radius:50%; border:none; flex-shrink:0;
   display:flex; align-items:center; justify-content:center; cursor:pointer;
-  transition:transform .15s, background .15s;
+  transition:transform .15s,background .15s;
 }
 .mine   .voice-play-btn { background:rgba(255,255,255,.25); color:white; }
 .theirs .voice-play-btn { background:var(--p100); color:var(--p600); }
 .voice-play-btn:hover { transform:scale(1.1); }
-.voice-waveform {
-  flex:1; display:flex; align-items:center; gap:2px; height:24px;
-}
-.voice-bar {
-  width:3px; border-radius:3px; flex-shrink:0;
-  transition:height .1s;
-}
-.mine   .voice-bar { background:rgba(255,255,255,.55); }
-.theirs .voice-bar { background:var(--p300); }
-.voice-bar.active { }
+.voice-waveform { flex:1; display:flex; align-items:center; gap:2px; height:24px; }
+.voice-bar { width:3px; border-radius:3px; flex-shrink:0; transition:height .1s; }
+.mine   .voice-bar        { background:rgba(255,255,255,.55); }
+.theirs .voice-bar        { background:var(--p300); }
 .mine   .voice-bar.active { background:white; }
 .theirs .voice-bar.active { background:var(--p600); }
 .voice-duration { font-size:.72rem; font-weight:700; white-space:nowrap; }
 .mine   .voice-duration { color:rgba(255,255,255,.8); }
 .theirs .voice-duration { color:var(--ts); }
-
-/* RECORDING INDICATOR */
 .recording-bar {
   display:flex; align-items:center; gap:10px; padding:10px 16px;
   background:rgba(252,228,236,.6); border-top:1px solid rgba(255,182,193,.2);
@@ -332,12 +282,9 @@ html, body, #root { height: 100%; font-family: var(--fn); }
 .rec-cancel {
   width:26px; height:26px; border-radius:50%; border:none;
   background:rgba(201,79,120,.15); color:var(--p600);
-  display:flex; align-items:center; justify-content:center; cursor:pointer;
-  transition:background .15s;
+  display:flex; align-items:center; justify-content:center; cursor:pointer; transition:background .15s;
 }
 .rec-cancel:hover { background:rgba(201,79,120,.25); }
-
-/* LIGHTBOX */
 .lightbox {
   position:fixed; inset:0; background:rgba(0,0,0,.87);
   display:flex; align-items:center; justify-content:center;
@@ -353,8 +300,6 @@ html, body, #root { height: 100%; font-family: var(--fn); }
   cursor:pointer; transition:background .2s;
 }
 .lb-close:hover { background:rgba(255,255,255,.3); }
-
-/* REPLY BAR */
 .reply-bar {
   display:flex; align-items:center; gap:10px; padding:8px 16px;
   background:rgba(252,228,236,.5); border-top:1px solid rgba(255,182,193,.2);
@@ -370,8 +315,6 @@ html, body, #root { height: 100%; font-family: var(--fn); }
   transition:background .15s;
 }
 .reply-bar-close:hover { background:rgba(201,79,120,.25); }
-
-/* PREVIEW STRIP */
 .preview-strip { display:flex; gap:8px; padding:10px 16px 2px; flex-wrap:wrap; border-top:1px solid rgba(255,182,193,.14); }
 .preview-item {
   position:relative; width:64px; height:64px; border-radius:12px; overflow:hidden;
@@ -387,12 +330,8 @@ html, body, #root { height: 100%; font-family: var(--fn); }
   position:absolute; bottom:2px; left:3px; font-size:.5rem;
   background:rgba(0,0,0,.5); color:white; border-radius:3px; padding:1px 4px; font-weight:800;
 }
-
-/* INPUT BAR */
 .input-bar { padding:10px 14px 14px; border-top:1px solid rgba(255,182,193,.16); background:rgba(255,255,255,.42); flex-shrink:0; }
 .input-row { display:flex; align-items:center; gap:8px; }
-
-/* icon buttons */
 .icon-btn {
   width:38px; height:38px; border-radius:50%; border:none;
   background:transparent; color:var(--p500);
@@ -401,7 +340,6 @@ html, body, #root { height: 100%; font-family: var(--fn); }
 }
 .icon-btn:hover { background:var(--p100); transform:scale(1.1); }
 .icon-btn.recording { background:rgba(232,120,154,.15); color:var(--p600); animation:recPulse 1s ease-in-out infinite; }
-
 .msg-input {
   flex:1; padding:10px 16px; border:1.5px solid var(--p200); border-radius:50px;
   font-family:var(--fn); font-size:.9rem; color:var(--td);
@@ -409,19 +347,16 @@ html, body, #root { height: 100%; font-family: var(--fn); }
 }
 .msg-input::placeholder { color:var(--ts); }
 .msg-input:focus { border-color:var(--p500); box-shadow:0 0 0 3px rgba(219,112,147,.1); }
-
 .send-btn {
   width:40px; height:40px; border-radius:50%; border:none;
   background:linear-gradient(135deg,var(--p400),var(--p600));
   color:white; display:flex; align-items:center; justify-content:center;
-  cursor:pointer; flex-shrink:0;
-  box-shadow:0 3px 14px rgba(201,79,120,.3);
+  cursor:pointer; flex-shrink:0; box-shadow:0 3px 14px rgba(201,79,120,.3);
   transition:transform .2s,box-shadow .2s,opacity .2s;
 }
 .send-btn:hover:not(:disabled) { transform:scale(1.1); box-shadow:0 5px 20px rgba(201,79,120,.4); }
 .send-btn:disabled { opacity:.4; cursor:not-allowed; }
 .file-input { display:none; }
-
 .empty { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:var(--ts); }
 .empty span { font-size:3rem; }
 .empty p { font-size:.85rem; font-weight:700; }
@@ -441,10 +376,10 @@ const GRAD = [
   "linear-gradient(135deg,#b39ddb,#4527a0)",
 ];
 const _cm = {}, _ci = { v: 0 };
-const colorFor = (n) => { if (!_cm[n]) _cm[n] = GRAD[_ci.v++ % GRAD.length]; return _cm[n]; };
-const initials  = (n) => (n ? n.charAt(0).toUpperCase() : "?");
-const fmtTime   = (ts) => new Date(ts).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
-const fmtDate   = (ts) => {
+const colorFor    = (n) => { if (!_cm[n]) _cm[n] = GRAD[_ci.v++ % GRAD.length]; return _cm[n]; };
+const initials    = (n) => (n ? n.charAt(0).toUpperCase() : "?");
+const fmtTime     = (ts) => new Date(ts).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+const fmtDate     = (ts) => {
   const d = new Date(ts), t = new Date();
   const diff = new Date(t.getFullYear(), t.getMonth(), t.getDate()) -
                new Date(d.getFullYear(), d.getMonth(), d.getDate());
@@ -452,7 +387,7 @@ const fmtDate   = (ts) => {
   if (diff === 86400000) return "Yesterday";
   return d.toLocaleDateString([], { month: "short", day: "numeric" });
 };
-const snippetOf = (msg) => {
+const snippetOf   = (msg) => {
   if (!msg) return "";
   if (msg.type === "IMAGE") return "📷 Photo";
   if (msg.type === "VIDEO") return "🎥 Video";
@@ -463,21 +398,18 @@ const fmtDuration = (secs) => {
   const m = Math.floor(secs / 60), s = secs % 60;
   return `${m}:${String(s).padStart(2, "0")}`;
 };
-// Generate fake waveform bars for visual
 const makeWave = (seed, count = 20) => {
   const bars = [];
-  for (let i = 0; i < count; i++) {
-    const h = 4 + ((Math.sin(seed * 0.3 + i * 0.7) + 1) / 2) * 16;
-    bars.push(Math.round(h));
-  }
+  for (let i = 0; i < count; i++)
+    bars.push(Math.round(4 + ((Math.sin(seed * 0.3 + i * 0.7) + 1) / 2) * 16));
   return bars;
 };
 
 /* ═══════════════════════════════════════════
-   VOICE BUBBLE COMPONENT
+   VOICE BUBBLE
 ═══════════════════════════════════════════ */
-function VoiceBubble({ msg, isMe }) {
-  const [playing, setPlaying] = useState(false);
+function VoiceBubble({ msg }) {
+  const [playing,  setPlaying]  = useState(false);
   const [progress, setProgress] = useState(0);
   const audioRef = useRef(null);
   const bars = makeWave(msg.id?.charCodeAt(0) || 42);
@@ -495,11 +427,10 @@ function VoiceBubble({ msg, isMe }) {
     const audio = audioRef.current;
     if (!audio) return;
     if (playing) { audio.pause(); setPlaying(false); }
-    else          { audio.play(); setPlaying(true); }
+    else         { audio.play();  setPlaying(true);  }
   };
 
   const activeIdx = Math.floor(progress * bars.length);
-
   return (
     <div className="voice-bubble">
       <button className="voice-play-btn" onClick={togglePlay}>
@@ -507,16 +438,10 @@ function VoiceBubble({ msg, isMe }) {
       </button>
       <div className="voice-waveform">
         {bars.map((h, i) => (
-          <div
-            key={i}
-            className={`voice-bar${i <= activeIdx ? " active" : ""}`}
-            style={{ height: h + "px" }}
-          />
+          <div key={i} className={`voice-bar${i <= activeIdx ? " active" : ""}`} style={{ height: h + "px" }} />
         ))}
       </div>
-      <span className="voice-duration">
-        {msg.duration ? fmtDuration(msg.duration) : "0:00"}
-      </span>
+      <span className="voice-duration">{msg.duration ? fmtDuration(msg.duration) : "0:00"}</span>
     </div>
   );
 }
@@ -556,35 +481,26 @@ function MsgBubble({ msg, isMe, showAvatar, showName, pos, onMedia, onReply, all
       )}
       <div className="msg-col">
         {showName && !isMe && <div className="msg-sender-name">{msg.sender}</div>}
-
         {replyMsg && (
           <div className="reply-preview">
             <span className="reply-preview-sender">{replyMsg.sender}</span>
             <span className="reply-preview-text">{snippetOf(replyMsg)}</span>
           </div>
         )}
-
         <div className="bubble-wrap">
           {isMedia ? (
-            <div
-              className="media-bubble"
-              onClick={() => !msg.uploading && onMedia(msg.fileUrl || msg.localUrl, msg.type)}
-            >
+            <div className="media-bubble" onClick={() => !msg.uploading && onMedia(msg.fileUrl || msg.localUrl, msg.type)}>
               {msg.type === "IMAGE"
                 ? <img src={msg.fileUrl || msg.localUrl} alt="media" />
                 : <video src={msg.fileUrl || msg.localUrl} />}
-              {msg.uploading && (
-                <div className="upload-overlay"><div className="spinner" /> Uploading…</div>
-              )}
+              {msg.uploading && <div className="upload-overlay"><div className="spinner" /> Uploading…</div>}
             </div>
           ) : isVoice ? (
             <VoiceBubble msg={msg} isMe={isMe} />
           ) : (
             <div className={`bubble ${pos}`}>{msg.content}</div>
           )}
-          <button className="reply-btn" title="Reply" onClick={() => onReply(msg)}>
-            <IconReply />
-          </button>
+          <button className="reply-btn" title="Reply" onClick={() => onReply(msg)}><IconReply /></button>
         </div>
         <div className="bubble-time">{fmtTime(msg.timestamp)}</div>
       </div>
@@ -601,17 +517,17 @@ function MsgBubble({ msg, isMe, showAvatar, showName, pos, onMedia, onReply, all
    MAIN
 ═══════════════════════════════════════════ */
 export default function WebSocketClient() {
-  const [name,          setName]          = useState("");
-  const [joined,        setJoined]        = useState(false);
-  const [connected,     setConnected]     = useState(false);
-  const [messages,      setMessages]      = useState([]);
-  const [input,         setInput]         = useState("");
-  const [pendingFiles,  setPendingFiles]  = useState([]);
-  const [lightbox,      setLightbox]      = useState(null);
-  const [replyTo,       setReplyTo]       = useState(null);
-  const [onlineUsers,   setOnlineUsers]   = useState([]);
-  const [recording,     setRecording]     = useState(false);
-  const [recSeconds,    setRecSeconds]    = useState(0);
+  const [name,         setName]         = useState("");
+  const [joined,       setJoined]       = useState(false);
+  const [connected,    setConnected]    = useState(false);
+  const [messages,     setMessages]     = useState([]);
+  const [input,        setInput]        = useState("");
+  const [pendingFiles, setPendingFiles] = useState([]);
+  const [lightbox,     setLightbox]     = useState(null);
+  const [replyTo,      setReplyTo]      = useState(null);
+  const [onlineUsers,  setOnlineUsers]  = useState([]);
+  const [recording,    setRecording]    = useState(false);
+  const [recSeconds,   setRecSeconds]   = useState(0);
 
   const clientRef    = useRef(null);
   const bottomRef    = useRef(null);
@@ -621,17 +537,42 @@ export default function WebSocketClient() {
   const recChunks    = useRef([]);
   const recTimer     = useRef(null);
 
+  // ── Stores fileUrls we uploaded ourselves so we can skip the WS bounce-back ──
+  const sentFileUrls = useRef(new Set());
+
   /* ── WebSocket ── */
   useEffect(() => {
     if (!joined || !name.trim()) return;
+
     const client = new Client({
       webSocketFactory: () => new SockJS(WS_URL),
       onConnect: () => {
         setConnected(true);
+
         client.subscribe("/topic/channel1", (frame) => {
           const body = JSON.parse(frame.body);
-          const msg  = { ...body, timestamp: body.timestamp || Date.now(), id: body.id || Math.random().toString(36).slice(2) };
+
+          // ── DEDUP: skip our own media/voice bounce-back ──
+          // sentFileUrls is a ref (synchronous), so this check is instant
+          // and does NOT depend on backend carrying any extra field
+          if (
+            body.sender === name &&
+            (body.type === "IMAGE" || body.type === "VIDEO" || body.type === "VOICE") &&
+            body.fileUrl &&
+            sentFileUrls.current.has(body.fileUrl)
+          ) {
+            sentFileUrls.current.delete(body.fileUrl); // clean up
+            return; // already have optimistic message — skip duplicate
+          }
+
+          const msg = {
+            ...body,
+            timestamp: body.timestamp || Date.now(),
+            id: body.id || Math.random().toString(36).slice(2),
+          };
+
           setMessages(prev => [...prev, msg]);
+
           if (msg.type === "JOIN") {
             setOnlineUsers(prev => {
               const exists = prev.find(u => u.name === msg.sender);
@@ -639,64 +580,142 @@ export default function WebSocketClient() {
               return [...prev, { name: msg.sender, online: true }];
             });
           }
-          if (msg.type === "LEAVE") setOnlineUsers(prev => prev.map(u => u.name === msg.sender ? { ...u, online: false } : u));
+          if (msg.type === "LEAVE") {
+            setOnlineUsers(prev => prev.map(u =>
+              u.name === msg.sender ? { ...u, online: false } : u
+            ));
+          }
         });
-        client.publish({ destination: "/app/chat", body: JSON.stringify({ sender: name, content: "joined the chat", type: "JOIN", timestamp: Date.now() }) });
-        setOnlineUsers(prev => prev.find(u => u.name === name) ? prev.map(u => u.name === name ? { ...u, online: true } : u) : [...prev, { name, online: true }]);
+
+        client.publish({
+          destination: "/app/chat",
+          body: JSON.stringify({
+            sender: name, content: "joined the chat",
+            type: "JOIN", timestamp: Date.now(),
+          }),
+        });
+
+        setOnlineUsers(prev =>
+          prev.find(u => u.name === name)
+            ? prev.map(u => u.name === name ? { ...u, online: true } : u)
+            : [...prev, { name, online: true }]
+        );
       },
-      onDisconnect: () => { setConnected(false); setOnlineUsers(prev => prev.map(u => u.name === name ? { ...u, online: false } : u)); },
+      onDisconnect: () => {
+        setConnected(false);
+        setOnlineUsers(prev => prev.map(u =>
+          u.name === name ? { ...u, online: false } : u
+        ));
+      },
     });
+
     client.activate();
     clientRef.current = client;
+
     return () => {
-      client.publish({ destination: "/app/chat", body: JSON.stringify({ sender: name, content: "left the chat", type: "LEAVE", timestamp: Date.now() }) });
+      client.publish({
+        destination: "/app/chat",
+        body: JSON.stringify({
+          sender: name, content: "left the chat",
+          type: "LEAVE", timestamp: Date.now(),
+        }),
+      });
       client.deactivate();
     };
   }, [joined, name]);
 
-  useEffect(() => { bottomRef.current?.scrollIntoView({ behavior: "smooth" }); }, [messages]);
+  useEffect(() => {
+    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages]);
 
   /* ── Send text ── */
   const sendText = useCallback(() => {
     if (!input.trim() || !clientRef.current?.connected) return;
     clientRef.current.publish({
       destination: "/app/chat",
-      body: JSON.stringify({ sender: name, content: input.trim(), type: "CHAT", timestamp: Date.now(), replyToId: replyTo?.id || null }),
+      body: JSON.stringify({
+        sender: name, content: input.trim(),
+        type: "CHAT", timestamp: Date.now(),
+        replyToId: replyTo?.id || null,
+      }),
     });
-    setInput(""); setReplyTo(null);
+    setInput("");
+    setReplyTo(null);
   }, [input, name, replyTo]);
 
   /* ── File pick ── */
   const handleFilePick = (e) => {
     const files = Array.from(e.target.files);
-    setPendingFiles(prev => [...prev, ...files.map(f => ({ file: f, localUrl: URL.createObjectURL(f), type: f.type.startsWith("video") ? "VIDEO" : "IMAGE" }))]);
+    setPendingFiles(prev => [
+      ...prev,
+      ...files.map(f => ({
+        file: f,
+        localUrl: URL.createObjectURL(f),
+        type: f.type.startsWith("video") ? "VIDEO" : "IMAGE",
+      })),
+    ]);
     e.target.value = "";
   };
 
   /* ── Upload + broadcast ── */
   const uploadAndSend = async (item, extraFields = {}) => {
     const tempId = Math.random().toString(36).slice(2);
-    setMessages(prev => [...prev, { id: tempId, sender: name, type: item.type, localUrl: item.localUrl, fileUrl: null, uploading: true, timestamp: Date.now(), replyToId: replyTo?.id || null, ...extraFields }]);
+
+    // Show local preview immediately
+    setMessages(prev => [...prev, {
+      id: tempId,
+      sender: name,
+      type: item.type,
+      localUrl: item.localUrl,
+      fileUrl: null,
+      uploading: true,
+      timestamp: Date.now(),
+      replyToId: replyTo?.id || null,
+      ...extraFields,
+    }]);
     setReplyTo(null);
+
     try {
       const form = new FormData();
       form.append("file", item.file);
       form.append("sender", name);
       const res = await fetch(UPLOAD_URL, { method: "POST", body: form });
       const { fileUrl } = await res.json();
-      setMessages(prev => prev.map(m => m.id === tempId ? { ...m, fileUrl, uploading: false } : m));
+
+      // ── Register fileUrl BEFORE publishing so subscriber can match it instantly ──
+      sentFileUrls.current.add(fileUrl);
+
+      // Swap optimistic preview → real URL
+      setMessages(prev => prev.map(m =>
+        m.id === tempId ? { ...m, fileUrl, uploading: false } : m
+      ));
+
+      // Broadcast to everyone else
       clientRef.current?.publish({
         destination: "/app/chat",
-        body: JSON.stringify({ sender: name, type: item.type, content: "", fileUrl, timestamp: Date.now(), replyToId: extraFields.replyToId || null, duration: extraFields.duration || null }),
+        body: JSON.stringify({
+          sender: name,
+          type: item.type,
+          content: "",
+          fileUrl,
+          timestamp: Date.now(),
+          replyToId: extraFields.replyToId || null,
+          duration:  extraFields.duration  || null,
+        }),
       });
+
     } catch {
       setMessages(prev => prev.filter(m => m.id !== tempId));
       alert("Upload failed. Please try again.");
     }
   };
 
+  /* ── Combined send ── */
   const handleSend = async () => {
-    if (pendingFiles.length > 0) { for (const item of pendingFiles) await uploadAndSend(item); setPendingFiles([]); }
+    if (pendingFiles.length > 0) {
+      for (const item of pendingFiles) await uploadAndSend(item);
+      setPendingFiles([]);
+    }
     if (input.trim()) sendText();
   };
 
@@ -708,12 +727,15 @@ export default function WebSocketClient() {
       recChunks.current = [];
       mr.ondataavailable = e => { if (e.data.size > 0) recChunks.current.push(e.data); };
       mr.onstop = async () => {
-        const blob = new Blob(recChunks.current, { type: "audio/webm" });
-        const file = new File([blob], `voice_${Date.now()}.webm`, { type: "audio/webm" });
+        const blob     = new Blob(recChunks.current, { type: "audio/webm" });
+        const file     = new File([blob], `voice_${Date.now()}.webm`, { type: "audio/webm" });
         const localUrl = URL.createObjectURL(blob);
         const duration = recSeconds;
         stream.getTracks().forEach(t => t.stop());
-        await uploadAndSend({ file, localUrl, type: "VOICE" }, { duration, replyToId: replyTo?.id || null });
+        await uploadAndSend(
+          { file, localUrl, type: "VOICE" },
+          { duration, replyToId: replyTo?.id || null }
+        );
         setRecSeconds(0);
       };
       mr.start();
@@ -744,7 +766,10 @@ export default function WebSocketClient() {
     recChunks.current = [];
   };
 
-  const handleReply = (msg) => { setReplyTo(msg); inputRef.current?.focus(); };
+  const handleReply = (msg) => {
+    setReplyTo(msg);
+    inputRef.current?.focus();
+  };
 
   /* ── Group bubbles ── */
   const grouped = messages.map((msg, i) => {
@@ -768,9 +793,14 @@ export default function WebSocketClient() {
             <span className="join-emoji">💬</span>
             <h1 className="join-title">Join the Chat</h1>
             <p className="join-sub">Pick a name and jump right in ✨</p>
-            <input className="join-input" value={name} onChange={e => setName(e.target.value)}
+            <input
+              className="join-input"
+              value={name}
+              onChange={e => setName(e.target.value)}
               onKeyDown={e => e.key === "Enter" && name.trim() && setJoined(true)}
-              placeholder="Your name…" autoFocus />
+              placeholder="Your name…"
+              autoFocus
+            />
             <button className="join-btn" disabled={!name.trim()} onClick={() => setJoined(true)}>
               Start Chatting 🌸
             </button>
@@ -795,10 +825,14 @@ export default function WebSocketClient() {
             <div className="header-av">🌷</div>
             <div>
               <div className="header-name">Petal Chat</div>
-              <div className="header-sub">{connected ? `${onlineCount} online now` : "Reconnecting…"}</div>
+              <div className="header-sub">
+                {connected ? `${onlineCount} online now` : "Reconnecting…"}
+              </div>
             </div>
             <div className="header-right">
-              <div className="msg-av" style={{ background: colorFor(name) }} title={name}>{initials(name)}</div>
+              <div className="msg-av" style={{ background: colorFor(name) }} title={name}>
+                {initials(name)}
+              </div>
             </div>
           </div>
 
@@ -822,15 +856,23 @@ export default function WebSocketClient() {
               ? <div className="empty"><span>💌</span><p>No messages yet — say something!</p></div>
               : grouped.map(({ msg, showAvatar, showName, pos }) => {
                   const d = fmtDate(msg.timestamp);
-                  const sep = d !== lastDate ? (lastDate = d, <div className="date-sep" key={`sep-${msg.id}`}>{d}</div>) : null;
+                  const sep = d !== lastDate
+                    ? (lastDate = d, <div className="date-sep" key={`sep-${msg.id}`}>{d}</div>)
+                    : null;
                   return (
                     <>
                       {sep}
-                      <MsgBubble key={msg.id} msg={msg} isMe={msg.sender === name}
-                        showAvatar={showAvatar} showName={showName} pos={pos}
+                      <MsgBubble
+                        key={msg.id}
+                        msg={msg}
+                        isMe={msg.sender === name}
+                        showAvatar={showAvatar}
+                        showName={showName}
+                        pos={pos}
                         allMessages={messages}
                         onMedia={(src, type) => setLightbox({ src, type })}
-                        onReply={handleReply} />
+                        onReply={handleReply}
+                      />
                     </>
                   );
                 })
@@ -843,9 +885,14 @@ export default function WebSocketClient() {
             <div className="preview-strip">
               {pendingFiles.map((item, i) => (
                 <div className="preview-item" key={i}>
-                  {item.type === "IMAGE" ? <img src={item.localUrl} alt="" /> : <video src={item.localUrl} />}
+                  {item.type === "IMAGE"
+                    ? <img src={item.localUrl} alt="" />
+                    : <video src={item.localUrl} />}
                   <span className="preview-badge">{item.type === "VIDEO" ? "VID" : "IMG"}</span>
-                  <button className="preview-remove" onClick={() => setPendingFiles(p => p.filter((_, j) => j !== i))}><IconClose /></button>
+                  <button
+                    className="preview-remove"
+                    onClick={() => setPendingFiles(p => p.filter((_, j) => j !== i))}
+                  ><IconClose /></button>
                 </div>
               ))}
             </div>
@@ -874,10 +921,15 @@ export default function WebSocketClient() {
 
           {/* INPUT BAR */}
           <div className="input-bar">
-            <input ref={fileRef} className="file-input" type="file" accept="image/*,video/*" multiple onChange={handleFilePick} />
+            <input
+              ref={fileRef}
+              className="file-input"
+              type="file"
+              accept="image/*,video/*"
+              multiple
+              onChange={handleFilePick}
+            />
             <div className="input-row">
-
-              {/* LEFT — mic / stop recording */}
               <button
                 className={`icon-btn${recording ? " recording" : ""}`}
                 title={recording ? "Send voice" : "Voice message"}
@@ -885,33 +937,38 @@ export default function WebSocketClient() {
               >
                 {recording ? <IconMicRecording /> : <IconMic />}
               </button>
-
-              {/* TEXT INPUT */}
               <input
                 ref={inputRef}
                 className="msg-input"
                 value={input}
                 onChange={e => setInput(e.target.value)}
                 onKeyDown={e => e.key === "Enter" && !e.shiftKey && handleSend()}
-                placeholder={recording ? "Recording… tap mic to send" : replyTo ? `Reply to ${replyTo.sender}…` : "Aa"}
+                placeholder={
+                  recording ? "Recording… tap mic to send"
+                  : replyTo  ? `Reply to ${replyTo.sender}…`
+                  : "Aa"
+                }
                 disabled={recording}
               />
-
-              {/* RIGHT — single media icon (image + video) */}
               <button className="icon-btn" title="Send photo or video" onClick={() => fileRef.current?.click()}>
                 <IconMedia />
               </button>
-
-              {/* SEND */}
-              <button className="send-btn" onClick={handleSend} disabled={!input.trim() && pendingFiles.length === 0 || recording}>
+              <button
+                className="send-btn"
+                onClick={handleSend}
+                disabled={(!input.trim() && pendingFiles.length === 0) || recording}
+              >
                 <IconSend />
               </button>
             </div>
           </div>
+
         </div>
       </div>
 
-      {lightbox && <Lightbox src={lightbox.src} type={lightbox.type} onClose={() => setLightbox(null)} />}
+      {lightbox && (
+        <Lightbox src={lightbox.src} type={lightbox.type} onClose={() => setLightbox(null)} />
+      )}
     </>
   );
 }

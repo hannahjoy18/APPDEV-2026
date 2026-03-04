@@ -6,6 +6,7 @@ public class Message {
     private String type;    
     private String fileUrl; 
     private String replyToId;
+    private String tempId;
     private Integer duration;
     private Long timestamp;
     
@@ -45,18 +46,25 @@ public class Message {
     public void setDuration(Integer duration) {
         this.duration = duration;
     }
+    public String getTempId() {
+        return tempId;
+    }
+    public void setTempId(String tempId) {
+        this.tempId = tempId;
+    }
     public Long timestamp() {
         return timestamp;
     }
     public void setTimestamp(Long timestamp) {
         this.timestamp = timestamp;
     }
-    public Message(String content, String sender, String type, String fileUrl, String replyToId, Integer duration, Long timestamp) {
+    public Message(String content, String sender, String type, String fileUrl, String replyToId, String tempId, Integer duration, Long timestamp) {
         this.content = content;
         this.sender = sender;
         this.type = type;
         this.fileUrl = fileUrl;
         this.replyToId = replyToId;
+        this.tempId = tempId;
         this.duration = duration;
         this.timestamp = timestamp;
     }
